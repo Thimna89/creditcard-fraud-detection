@@ -1,0 +1,1 @@
+numpy pandas matplotlib scikit-learn seaborn jupyter joblib python-dotenv imbalanced-learn

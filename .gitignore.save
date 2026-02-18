@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pynb_checkpoints
+data/raw/
+data/processed/
+.env
+models/*.joblib
+data/creditcard.csv
+data/creditcardfraud.zip
